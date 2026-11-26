@@ -1,0 +1,12 @@
+{
+  "source": "Synthetic demo dataset created for the UIveil hackathon product.",
+  "labels": [
+    "normal",
+    "scarcity",
+    "urgency",
+    "sneaking",
+    "obstruction"
+  ],
+  "sample_count": 30,
+  "model_type": "TF-IDF + MLP deep neural network"
+}
